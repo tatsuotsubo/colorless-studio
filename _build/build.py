@@ -452,7 +452,7 @@ MEMBERS = [
         "role": "Composer / Sound Designer / Music Producer / Manipulator",
         "img": "images/artist/guitar.jpg", "img_size": (430, 430),
         "foriio": "https://www.foriio.com/natsume0465", "foriio_user": "natsume0465",
-        "cats": ["作曲", "編曲", "Remix", "MIx - Mastering", "movie"],
+        "cats": ["作曲", "編曲", "Remix", "MIx - Mastering", "movie", "ライブ"],
         "form": "https://forms.gle/DxaPEA6bQQMPRxas5",
         "works": [
             "Lir.E 2nd ワンマンライブ「愛について：REC」　Manipulator",
