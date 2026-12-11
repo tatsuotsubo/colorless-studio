@@ -2,5 +2,10 @@ HTMLメモ.txt
 natsume/.vscode/launch.json
 videos/*.mp4
 videos/*.mov
-echo "videos/*.mp4" >> .gitignore
-echo "videos/*.mov" >> .gitignore
+
+# Mac が自動で作るファイル
+.DS_Store
+
+# 作業用のバックアップ（公開しない）
+*.bak
+*.bak-*
